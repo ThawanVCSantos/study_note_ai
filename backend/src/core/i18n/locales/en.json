@@ -1,0 +1,7 @@
+{
+  "workspace.not_found": "Workspace not found.",
+  "workspace_document.not_found": "Workspace document not found.",
+  "generation.no_documents": "No documents found in the workspace.",
+  "generation.no_document_content": "No documents with available content for generation.",
+  "generation.not_found": "Generation not found."
+}

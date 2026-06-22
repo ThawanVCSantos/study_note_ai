@@ -1,0 +1,195 @@
+{
+  "common": {
+    "appName": "Note AI",
+    "cancel": "Cancel",
+    "create": "Create",
+    "creating": "Creating...",
+    "close": "Close",
+    "retry": "Try again",
+    "name": "Name",
+    "uploading": "Uploading...",
+    "save": "Save",
+    "saving": "Saving...",
+    "delete": "Delete",
+    "deleting": "Deleting..."
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light mode",
+    "dark": "Dark mode"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The address you visited does not exist or has been moved.",
+    "backHome": "Back to workspaces"
+  },
+  "workspaces": {
+    "title": "Workspaces",
+    "description": "Organize your study materials into workspaces.",
+    "new": "New workspace",
+    "loadError": "Could not load workspaces.",
+    "notFound": "Workspace not found or unavailable.",
+    "cardSources_zero": "No sources",
+    "cardSources_one": "{{count}} source",
+    "cardSources_other": "{{count}} sources",
+    "cardLastActivity": "Last activity",
+    "actions": "Workspace actions",
+    "rename": "Rename",
+    "delete": "Delete",
+    "createSuccess": "Workspace created successfully.",
+    "createError": "Could not create the workspace.",
+    "renameSuccess": "Workspace renamed successfully.",
+    "renameError": "Could not rename the workspace.",
+    "deleteSuccess": "Workspace deleted successfully.",
+    "deleteError": "Could not delete the workspace."
+  },
+  "renameWorkspace": {
+    "title": "Rename workspace",
+    "description": "Change the workspace name."
+  },
+  "deleteWorkspace": {
+    "title": "Delete workspace",
+    "description": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone."
+  },
+  "detachSource": {
+    "title": "Remove source",
+    "description": "Are you sure you want to remove \"{{name}}\" from this workspace? The file stays in the system but is no longer a study source here."
+  },
+  "createWorkspace": {
+    "title": "New workspace",
+    "description": "Create a workspace to organize your sources and studies.",
+    "namePlaceholder": "E.g.: Calculus I"
+  },
+  "sources": {
+    "title": "Sources",
+    "description": "Documents used as study material.",
+    "addSource": "Add source",
+    "empty": "No sources attached.",
+    "uploadSuccess": "\"{{fileName}}\" attached successfully.",
+    "uploadError": "Failed to attach \"{{fileName}}\".",
+    "pageSuccess": "Page attached successfully.",
+    "pageError": "Could not capture the page.",
+    "capturing": "Capturing page...",
+    "download": "Download",
+    "downloadSuccess": "\"{{fileName}}\" downloaded successfully.",
+    "downloadError": "Could not download \"{{fileName}}\".",
+    "actions": "Source actions",
+    "detach": "Remove from workspace",
+    "detaching": "Removing...",
+    "detachSuccess": "\"{{fileName}}\" removed from workspace.",
+    "detachError": "Could not remove \"{{fileName}}\".",
+    "dialog": {
+      "title": "Add source",
+      "description": "Paste a page link or upload a document.",
+      "linkLabel": "Page link",
+      "linkPlaceholder": "https://...",
+      "continue": "Continue",
+      "or": "or",
+      "dropzoneTitle": "Drag a file or click to browse",
+      "dropzoneHint": "PDF, DOCX, TXT and other formats"
+    }
+  },
+  "generations": {
+    "title": "Generations",
+    "description": "Generate content from your sources.",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "failed": "Failed",
+    "empty": "No generations yet.",
+    "createSuccess": "{{type}} generation started.",
+    "createError": "Could not start the generation.",
+    "noDocuments": "Add at least one source before generating content.",
+    "noDocumentsHint": "Attach a source to enable generations.",
+    "showMore": "Show more ({{count}})",
+    "showLess": "Show less",
+    "status": {
+      "PENDING": "Pending",
+      "RUNNING": "Running",
+      "COMPLETED": "Completed",
+      "FAILED": "Failed"
+    },
+    "artifactTypes": {
+      "SUMMARY": "Summary",
+      "SIMPLIFICATION": "Simplification",
+      "FLASH_CARD": "Flashcards",
+      "QUIZ": "Quiz",
+      "MIND_MAP": "Mind map"
+    }
+  },
+  "apiErrors": {
+    "workspace.not_found": "Workspace not found.",
+    "workspace_document.not_found": "Workspace document not found.",
+    "generation.no_documents": "No documents found in the workspace."
+  },
+  "timeline": {
+    "title": "Timeline",
+    "description": "Workspace activity history.",
+    "empty": "No events recorded yet."
+  },
+  "eventTypes": {
+    "WORKSPACE_CREATED": "Workspace",
+    "DOCUMENT_ATTACHED": "Document",
+    "DOCUMENT_DETACHED": "Removed",
+    "GENERATION_STARTED": "Processing",
+    "GENERATION_COMPLETED": "Completed",
+    "GENERATION_FAILED": "Failed"
+  },
+  "timelineEvents": {
+    "WORKSPACE_CREATED": {
+      "title": "Workspace created",
+      "description": "New study space started."
+    },
+    "DOCUMENT_ATTACHED": {
+      "title": "{{name}} attached",
+      "description": "Document added as a workspace source."
+    },
+    "DOCUMENT_DETACHED": {
+      "title": "{{name}} removed",
+      "description": "Document detached from the workspace."
+    },
+    "GENERATION_STARTED": {
+      "title": "Generation started",
+      "titleWithTypes": "Generating {{types}}",
+      "description": "Processing selected sources.",
+      "descriptionWithTypes": "Processing {{types}} from selected sources."
+    },
+    "GENERATION_COMPLETED": {
+      "title": "Generation completed",
+      "titleWithTypes": "{{types}} ready",
+      "description": "All artifacts were processed successfully.",
+      "descriptionWithTypes": "{{count}} artifact(s) generated: {{types}}."
+    },
+    "GENERATION_FAILED": {
+      "title": "Generation failed",
+      "titleWithTypes": "Failed to generate {{types}}",
+      "description": "An error occurred during generation.",
+      "descriptionWithTypes": "An error occurred while generating {{types}}."
+    }
+  },
+  "artifacts": {
+    "actions": {
+      "open": "Open artifact"
+    },
+    "viewer": {
+      "title": "Artifact",
+      "description": "Content generated from your sources.",
+      "empty": "Content unavailable or invalid."
+    },
+    "flashCard": {
+      "front": "Front",
+      "back": "Back",
+      "flipHint": "Click to flip",
+      "previous": "Previous",
+      "next": "Next",
+      "counter": "{{current}} of {{total}}"
+    },
+    "quiz": {
+      "correctAnswer": "Correct answer: {{answer}}"
+    },
+    "mindMap": {
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "fitView": "Fit view"
+    }
+  }
+}

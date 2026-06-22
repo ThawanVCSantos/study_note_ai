@@ -1,0 +1,9 @@
+# Ambiente
+.env
+.env.*
+!.env.docker.example
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store

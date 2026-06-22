@@ -1,0 +1,42 @@
+from __future__ import annotations
+
+from datetime import datetime
+from typing import TYPE_CHECKING
+from uuid import UUID, uuid4
+
+from sqlalchemy import DateTime, String, func
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from src.core.database.base import Base
+
+if TYPE_CHECKING:
+    from src.domains.generation.models.generation import Generation
+    from src.domains.workspace_document.models.workspace_document import WorkspaceDocument
+    from src.domains.workspace_event.models.workspace_event import WorkspaceEvent
+
+
+class Workspace(Base):
+    __tablename__ = "workspace"
+
+    id: Mapped[UUID] = mapped_column(
+        primary_key=True,
+        default=uuid4,
+    )
+
+    name: Mapped[str] = mapped_column(String(255), nullable=False)
+
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now(), nullable=False
+    )
+
+    deleted_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True),
+    )
+
+    workspace_documents: Mapped[list[WorkspaceDocument]] = relationship()
+
+    workspace_events: Mapped[list[WorkspaceEvent]] = relationship()
+
+    generations: Mapped[list[Generation]] = relationship()

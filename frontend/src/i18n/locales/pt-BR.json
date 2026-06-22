@@ -1,0 +1,195 @@
+{
+  "common": {
+    "appName": "Note AI",
+    "cancel": "Cancelar",
+    "create": "Criar",
+    "creating": "Criando...",
+    "close": "Fechar",
+    "retry": "Tentar novamente",
+    "name": "Nome",
+    "uploading": "Enviando...",
+    "save": "Salvar",
+    "saving": "Salvando...",
+    "delete": "Excluir",
+    "deleting": "Excluindo..."
+  },
+  "theme": {
+    "toggle": "Alternar tema",
+    "light": "Modo claro",
+    "dark": "Modo escuro"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço que você acessou não existe ou foi movido.",
+    "backHome": "Voltar para workspaces"
+  },
+  "workspaces": {
+    "title": "Workspaces",
+    "description": "Organize seus materiais de estudo em workspaces.",
+    "new": "Novo workspace",
+    "loadError": "Não foi possível carregar os workspaces.",
+    "notFound": "Workspace não encontrado ou indisponível.",
+    "cardSources_zero": "Nenhuma fonte",
+    "cardSources_one": "{{count}} fonte",
+    "cardSources_other": "{{count}} fontes",
+    "cardLastActivity": "Última atividade",
+    "actions": "Ações do workspace",
+    "rename": "Renomear",
+    "delete": "Excluir",
+    "createSuccess": "Workspace criado com sucesso.",
+    "createError": "Não foi possível criar o workspace.",
+    "renameSuccess": "Workspace renomeado com sucesso.",
+    "renameError": "Não foi possível renomear o workspace.",
+    "deleteSuccess": "Workspace excluído com sucesso.",
+    "deleteError": "Não foi possível excluir o workspace."
+  },
+  "renameWorkspace": {
+    "title": "Renomear workspace",
+    "description": "Altere o nome do workspace."
+  },
+  "deleteWorkspace": {
+    "title": "Excluir workspace",
+    "description": "Tem certeza que deseja excluir \"{{name}}\"? Esta ação não pode ser desfeita."
+  },
+  "detachSource": {
+    "title": "Remover fonte",
+    "description": "Tem certeza que deseja remover \"{{name}}\" deste workspace? O arquivo permanece no sistema, mas deixa de ser fonte de estudo aqui."
+  },
+  "createWorkspace": {
+    "title": "Novo workspace",
+    "description": "Crie um workspace para organizar suas fontes e estudos.",
+    "namePlaceholder": "Ex.: Cálculo I"
+  },
+  "sources": {
+    "title": "Fontes",
+    "description": "Documentos usados como base de estudo.",
+    "addSource": "Adicionar fonte",
+    "empty": "Nenhuma fonte anexada.",
+    "uploadSuccess": "\"{{fileName}}\" anexado com sucesso.",
+    "uploadError": "Erro ao anexar \"{{fileName}}\".",
+    "pageSuccess": "Página anexada com sucesso.",
+    "pageError": "Não foi possível capturar a página.",
+    "capturing": "Capturando página...",
+    "download": "Baixar",
+    "downloadSuccess": "\"{{fileName}}\" baixado com sucesso.",
+    "downloadError": "Não foi possível baixar \"{{fileName}}\".",
+    "actions": "Ações da fonte",
+    "detach": "Remover do workspace",
+    "detaching": "Removendo...",
+    "detachSuccess": "\"{{fileName}}\" removido do workspace.",
+    "detachError": "Não foi possível remover \"{{fileName}}\".",
+    "dialog": {
+      "title": "Adicionar fonte",
+      "description": "Cole o link de uma página ou envie um documento.",
+      "linkLabel": "Link da página",
+      "linkPlaceholder": "https://...",
+      "continue": "Continuar",
+      "or": "ou",
+      "dropzoneTitle": "Arraste um arquivo ou clique para selecionar",
+      "dropzoneHint": "PDF, DOCX, TXT e outros formatos"
+    }
+  },
+  "generations": {
+    "title": "Gerações",
+    "description": "Gere conteúdos a partir das suas fontes.",
+    "inProgress": "Em andamento",
+    "completed": "Concluídas",
+    "failed": "Falhas",
+    "empty": "Nenhuma geração ainda.",
+    "createSuccess": "Geração de {{type}} iniciada.",
+    "createError": "Não foi possível iniciar a geração.",
+    "noDocuments": "Adicione pelo menos uma fonte antes de gerar conteúdo.",
+    "noDocumentsHint": "Anexe uma fonte para habilitar as gerações.",
+    "showMore": "Mostrar mais ({{count}})",
+    "showLess": "Mostrar menos",
+    "status": {
+      "PENDING": "Pendente",
+      "RUNNING": "Processando",
+      "COMPLETED": "Concluída",
+      "FAILED": "Falhou"
+    },
+    "artifactTypes": {
+      "SUMMARY": "Resumo",
+      "SIMPLIFICATION": "Simplificação",
+      "FLASH_CARD": "Flashcards",
+      "QUIZ": "Quiz",
+      "MIND_MAP": "Mapa mental"
+    }
+  },
+  "apiErrors": {
+    "workspace.not_found": "Workspace não encontrado.",
+    "workspace_document.not_found": "Documento do workspace não encontrado.",
+    "generation.no_documents": "Nenhum documento encontrado no workspace."
+  },
+  "timeline": {
+    "title": "Timeline",
+    "description": "Histórico de ações do workspace.",
+    "empty": "Nenhum evento registrado ainda."
+  },
+  "eventTypes": {
+    "WORKSPACE_CREATED": "Workspace",
+    "DOCUMENT_ATTACHED": "Documento",
+    "DOCUMENT_DETACHED": "Removido",
+    "GENERATION_STARTED": "Processando",
+    "GENERATION_COMPLETED": "Concluído",
+    "GENERATION_FAILED": "Falhou"
+  },
+  "timelineEvents": {
+    "WORKSPACE_CREATED": {
+      "title": "Workspace criado",
+      "description": "Novo espaço de estudo iniciado."
+    },
+    "DOCUMENT_ATTACHED": {
+      "title": "{{name}} anexado",
+      "description": "Documento adicionado como fonte do workspace."
+    },
+    "DOCUMENT_DETACHED": {
+      "title": "{{name}} removido",
+      "description": "Documento desanexado do workspace."
+    },
+    "GENERATION_STARTED": {
+      "title": "Geração iniciada",
+      "titleWithTypes": "Gerando {{types}}",
+      "description": "Processando as fontes selecionadas.",
+      "descriptionWithTypes": "Processando {{types}} a partir das fontes selecionadas."
+    },
+    "GENERATION_COMPLETED": {
+      "title": "Geração concluída",
+      "titleWithTypes": "{{types}} prontos",
+      "description": "Todos os artefatos foram processados com sucesso.",
+      "descriptionWithTypes": "{{count}} artefato(s) gerado(s): {{types}}."
+    },
+    "GENERATION_FAILED": {
+      "title": "Geração falhou",
+      "titleWithTypes": "Falha ao gerar {{types}}",
+      "description": "Ocorreu um erro durante a geração.",
+      "descriptionWithTypes": "Ocorreu um erro ao gerar {{types}}."
+    }
+  },
+  "artifacts": {
+    "actions": {
+      "open": "Abrir artefato"
+    },
+    "viewer": {
+      "title": "Artefato",
+      "description": "Conteúdo gerado a partir das suas fontes.",
+      "empty": "Conteúdo indisponível ou inválido."
+    },
+    "flashCard": {
+      "front": "Frente",
+      "back": "Verso",
+      "flipHint": "Clique para virar",
+      "previous": "Anterior",
+      "next": "Próximo",
+      "counter": "{{current}} de {{total}}"
+    },
+    "quiz": {
+      "correctAnswer": "Resposta correta: {{answer}}"
+    },
+    "mindMap": {
+      "zoomIn": "Aumentar zoom",
+      "zoomOut": "Diminuir zoom",
+      "fitView": "Ajustar visualização"
+    }
+  }
+}
